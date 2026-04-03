@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Values</title>
+</head>
+<body>
+
+<h2>Random Numbers:</h2>
+<p id="output"></p>
+
+<script>
+var i = 0 ;
+var result = "";
+
+while (i < 5) {
+    var num = Math.random();
+    result += num + "<br>";
+    i++;
+}
+
+document.getElementById("output").innerHTML = result;
+</script>
+
+</body>
+</html>
